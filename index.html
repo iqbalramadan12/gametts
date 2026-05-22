@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TTS Gampang & Seru</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <header>
+            <h1>💡 Game TTS Santai <span id="level-title">Level 1</span></h1>
+            <p id="level-theme">Tema: -</p>
+            <div class="stats-bar">
+                <div class="stat-card">⏱️ <span id="timer">03:00</span></div>
+                <div class="stat-card">⭐ Score: <span id="score">0</span></div>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <div class="grid-section">
+                <div id="crossword-grid" class="crossword-grid"></div>
+            </div>
+
+            <div class="clues-section">
+                <div class="answer-box-container">
+                    <h3>✍️ Pilih Pertanyaan di Bawah & Ketik Jawaban:</h3>
+                    <div class="input-group">
+                        <input type="text" id="user-answer-input" placeholder="Klik salah satu pertanyaan di bawah..." autocomplete="off">
+                        <button id="btn-submit-answer" class="btn btn-check">Kirim Jawaban</button>
+                    </div>
+                </div>
+
+                <div class="clue-box">
+                    <h3>➡️ Mendatar</h3>
+                    <ul id="across-clues"></ul>
+                </div>
+                <div class="clue-box">
+                    <h3>⬇️ Menurun</h3>
+                    <ul id="down-clues"></ul>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <div id="result-modal" class="modal hidden">
+        <div class="modal-content">
+            <h2 id="modal-status">Hebat! 🎉</h2>
+            <p id="modal-message">Kamu berhasil menyelesaikan level ini.</p>
+            <div class="modal-stats">
+                <p>Skor Akhir: <strong id="final-score">0</strong></p>
+                <p>Sisa Waktu: <strong id="final-time">00:00</strong></p>
+            </div>
+            <div class="modal-actions">
+                <button id="btn-restart" class="btn btn-check">Ulangi Level</button>
+                <button id="btn-next" class="btn btn-hint">Level Berikutnya ➡️</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
